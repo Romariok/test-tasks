@@ -22,6 +22,10 @@ public class FileManager {
 
                 for (int i = 0; i < fields.length; i++) {
                     String f = fields[i];
+                    if (f.isEmpty()) {
+                        values[i] = "";
+                        continue;
+                    }
                     if (f.length() < 2 || f.charAt(0) != '"' || f.charAt(f.length() - 1) != '"') {
                         valid = false;
                         break;
