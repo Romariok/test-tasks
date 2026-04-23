@@ -19,10 +19,10 @@ public class App {
 
         List<List<String[]>> groups = group(rows);
 
-        long elapsed = System.currentTimeMillis() - startTime;
-
         String outputPath = "output.txt";
         FileManager.writeGroups(groups, outputPath);
+
+        long elapsed = System.currentTimeMillis() - startTime;
 
         System.out.printf("Finished in %.2f sec. Output: %s%n", elapsed / 1000.0, outputPath);
     }
